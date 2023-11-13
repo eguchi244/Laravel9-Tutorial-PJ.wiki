@@ -97,9 +97,7 @@ root@~LaravelReactProject # chown www-data ./ -R
 # PHPコンテナからログアウトする
 root@~# exit
 ```
-4. ブラウザでLaravelの表示を確認する  
-ブラウザに [http://localhost/](http://localhost/) でアクセスして表示されればOKです。
-5. ポートが競合する場合など 必要に応じて .env ファイルを編集する
+4. ポートが競合する場合など 必要に応じて .env ファイルを編集する
 - ポートが競合する場合は下記のように書き換えてください
 ```
 APP_URL=http://localhost:8880
@@ -115,7 +113,7 @@ root@~# php artisan key:generate
 # PHPコンテナからログアウトする
 root@~# exit
 ```
-6. JSモジュールのセットアップをする
+5. JSモジュールのセットアップをする
 ```
 # nodeコンテナにログインする
 $ docker-compose exec node /bin/sh
@@ -133,13 +131,20 @@ root@~# npm install && npm run dev
 # nodeコンテナからログアウトする
 root@~# exit
 ```
-6. ブラウザでLaravelの表示を確認する  
+5. 完了
+
+## 動作確認
+1. ブラウザでLaravelのデフォルトページの表示を確認する  
 ブラウザに [http://localhost/](http://localhost/) でアクセスして表示されればOKです。
+2. ToDoAppのログインテスト
+ブラウザに [http://localhost/login](http://localhost/login) でアクセスしてログインする
+- Seeder または 会員テストデータ（Zenn記事）のユーザーアカウントでログインしてください
+3. phpMyAdmin（DB管理ツール）　の表示を確認する
+ブラウザに [http://localhost:8080](http://localhost:8080) でアクセスして表示されればOKです。
+4. Mailhog（メールテストサーバ）の表示を確認する 
+ブラウザに [http://localhost:8025](http://localhost:8025) でアクセスして表示されればOKです。
 
 
-
-
-15. 完了
 
 ## 今後の作業について
 Laravelの導入トレーニングである Zenn の記事に沿って作業を実施してください。  
