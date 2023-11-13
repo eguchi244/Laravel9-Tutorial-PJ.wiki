@@ -131,7 +131,19 @@ root@~# npm install && npm run dev
 # nodeコンテナからログアウトする
 root@~# exit
 ```
-5. 完了
+5. migrationとSeeederを実行する
+```
+# PHPコンテナにログインする
+$ docker-compose exec php bash
+root@~# cd Laravel9TaskList
+# migrationを実行する
+root@~# php artisan migrate
+# Seeederを実行する
+root@~# php artisan migrate
+# PHPコンテナからログアウトする
+root@~# exit
+```
+6. 完了
 
 ## 動作確認
 1. ブラウザでLaravelのデフォルトページの表示を確認する  
