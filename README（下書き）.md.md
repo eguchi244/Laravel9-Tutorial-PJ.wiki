@@ -157,7 +157,7 @@ root@~# exit
 ブラウザに [http://localhost/](http://localhost/) でアクセスして表示されればOKです。
 2. ToDoAppのログインテスト  
 ブラウザに [http://localhost/login](http://localhost/login) でアクセスしてログインする
-- Seeder または 会員テストデータ（Zenn記事）のユーザーアカウントでログインしてください
+- Seeder または 会員テストデータ（Zenn記事）のユーザーアカウントを確認してログインしてください
 3. phpMyAdmin（DB管理ツール）　の表示を確認する  
 ブラウザに [http://localhost:8080](http://localhost:8080) でアクセスして表示されればOKです。
 4. Mailhog（メールテストサーバ）の表示を確認する   
