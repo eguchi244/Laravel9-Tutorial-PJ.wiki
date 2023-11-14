@@ -124,7 +124,7 @@ root@~# exit
 $ docker-compose exec php bash
 root@~# cd Laravel9TaskList
 # migrationを実行する
-root@~# php artisan migrate
+root@~# php artisan migrate:fresh
 # Seeederを実行する
 root@~# php artisan db:seed
 # PHPコンテナからログアウトする
