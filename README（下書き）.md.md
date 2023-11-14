@@ -126,12 +126,31 @@ root@~# cd Laravel9TaskList
 # migrationを実行する
 root@~# php artisan migrate
 # Seeederを実行する
-root@~# php artisan migrate
-# DBを確認する
-root@~# 
+root@~# php artisan db:seed
 # PHPコンテナからログアウトする
 root@~# exit
 ```
+6. データーベースを確認する
+```
+# DBコンテナにログインする
+$ docker-compose exec db bash
+# MySQLにログインする(.envでアカウントを確認する)
+root@~# mysql -u <ユーザー名> -p
+Enter password: <DBのパスワードを入力> 
+# DBを確認する
+mysql> show databases;
+# DBを選択する
+mysql> use mysql_test_db;
+# テーブルを確認する
+mysql> SHOW TABLES;
+# テーブルのデータを確認する
+mysql> SELECT * FROM <テーブル名>;
+# MySQLからログアウトする
+mysql>quit
+# DBコンテナからログアウトする
+root@~# exit
+```
+
 
 ## 動作確認
 1. ブラウザでLaravelのデフォルトページの表示を確認する  
