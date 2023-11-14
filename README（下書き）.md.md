@@ -122,7 +122,6 @@ root@~# exit
 ```
 # PHPコンテナにログインする
 $ docker-compose exec php bash
-root@~# 
 root@~# cd Laravel9TaskList
 # migrationを実行する
 root@~# php artisan migrate
