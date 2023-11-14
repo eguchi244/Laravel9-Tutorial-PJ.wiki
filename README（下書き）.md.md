@@ -143,14 +143,15 @@ mysql> show databases;
 mysql> use mysql_test_db;
 # テーブルを確認する
 mysql> SHOW TABLES;
-# テーブルのデータを確認する
-mysql> SELECT * FROM <テーブル名>;
+# foldersテーブルのデータを確認する
+mysql> SELECT * FROM folders;
+# tasksテーブルのデータを確認する
+mysql> SELECT * FROM tasks;
 # MySQLからログアウトする
 mysql>quit
 # DBコンテナからログアウトする
 root@~# exit
 ```
-
 
 ## 動作確認
 1. ブラウザでLaravelのデフォルトページの表示を確認する  
