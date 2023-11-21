@@ -164,6 +164,4 @@ root@~# exit
 4. Mailhog（メールテストサーバ）の表示を確認する   
 ブラウザに [http://localhost:8025](http://localhost:8025) でアクセスして表示されればOKです。
 
-## 今後の作業について
-Laravelの導入トレーニングである Zenn の記事に沿って作業を実施してください。  
-[Laravel入門 - Laravelを使ってみよう!](https://zenn.dev/eguchi244_dev/books/laravel-tutorial-books)
+以上です。
