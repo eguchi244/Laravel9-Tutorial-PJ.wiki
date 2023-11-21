@@ -6,7 +6,7 @@ Laravel9のチュートリアル（Laravel入門 - Laravelを使ってみよう!
 [Laravel入門 - Laravelを使ってみよう!](https://zenn.dev/eguchi244_dev/books/laravel-tutorial-books)
 
 ## 目的＆内容
-開発中の ToDoApp(ToDoListアプリ) を Docker による Laravel9 の環境構築を実施します。  
+開発中の ToDoApp(ToDoListアプリ) を Docker による Laravel9 で環境構築を実施します。  
 この README は Github から環境構築するための手順を記載したものです。
 
 ## システム構成
