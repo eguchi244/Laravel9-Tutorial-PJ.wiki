@@ -100,25 +100,8 @@ root@~# php artisan key:generate
 # PHPコンテナからログアウトする
 root@~# exit
 ```
-5. JSモジュールのセットアップをする
-```
-# nodeコンテナにログインする
-$ docker-compose exec node /bin/sh
-root@~# cd Laravel9TaskList
-# 各種loaderをインストールするために npm をビルドする
-root@~# npm install && npm run dev
-# インストールされたJSモジュールを全部消す
-root@~# rm -rf node_modules
-# インストールされたJSモジュールのバージョン情報を消す
-root@~# rm -rf package-lock.json
-# npmのキャッシュをクリアする
-root@~# npm cache clear --force
-# npm(jsモジュール)を再インストールして実行する
-root@~# npm install && npm run dev
-# nodeコンテナからログアウトする
-root@~# exit
-```
-5. migrationとSeeederを実行する
+
+4. migrationとSeeederを実行する
 ```
 # PHPコンテナにログインする
 $ docker-compose exec php bash
@@ -130,7 +113,7 @@ root@~# php artisan db:seed
 # PHPコンテナからログアウトする
 root@~# exit
 ```
-6. データーベースを確認する
+5. データーベースを確認する
 ```
 # DBコンテナにログインする
 $ docker-compose exec db bash
