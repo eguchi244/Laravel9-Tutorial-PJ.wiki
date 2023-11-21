@@ -146,7 +146,7 @@ root@~# exit
 4. Mailhog（メールテストサーバ）の表示を確認する   
 ブラウザに [http://localhost:8025](http://localhost:8025) でアクセスして表示されればOKです。
 5. ToDoAppのログインテスト （未実装）
-ブラウザに [http://localhost/login](http://localhost/login) でアクセスしてログインする
+ブラウザに [http://localhost/login](http://localhost/login) でアクセスしてログインする  
 - Seeder または 会員テストデータ（Zenn記事）のユーザーアカウントを確認してログインしてください
 
 以上です。
