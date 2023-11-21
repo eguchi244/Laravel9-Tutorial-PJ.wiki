@@ -135,7 +135,7 @@ root@~# exit
 # DBコンテナにログインする
 $ docker-compose exec db bash
 # MySQLにログインする(.envでアカウントを確認する)
-root@~# mysql -u <ユーザー名> -p
+root@~# mysql -u <ユーザー名> -p -p --default-character-set=utf8mb4
 Enter password: <DBのパスワードを入力> 
 # DBを確認する
 mysql> show databases;
