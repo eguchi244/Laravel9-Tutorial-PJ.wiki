@@ -80,7 +80,7 @@ root@~# php artisan key:generate
 root@~# php artisan --version
 # 念の為に権限を与える
 # PermissionDeniedエラーがでる場合の対処方法
-root@~LaravelReactProject # chown www-data ./ -R
+root@~# chown www-data ./ -R
 # PHPコンテナからログアウトする
 root@~# exit
 ```
