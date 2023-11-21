@@ -101,7 +101,7 @@ root@~# php artisan key:generate
 root@~# exit
 ```
 
-4. migrationとSeeederを実行する
+5. migrationとSeeederを実行する
 ```
 # PHPコンテナにログインする
 $ docker-compose exec php bash
@@ -113,7 +113,7 @@ root@~# php artisan db:seed
 # PHPコンテナからログアウトする
 root@~# exit
 ```
-5. データーベースを確認する
+6. データーベースを確認する
 ```
 # DBコンテナにログインする
 $ docker-compose exec db bash
