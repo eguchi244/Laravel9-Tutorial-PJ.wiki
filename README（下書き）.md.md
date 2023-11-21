@@ -90,7 +90,7 @@ root@~# exit
 APP_URL=http://localhost:8880
 APP_PORT=8880
 ```
-- 「4」で .env を書き換えてる場合は再度ターミナルでキージェネレートする
+- .env を書き換えてる場合は再度ターミナルでキージェネレートする
 ```
 # PHPコンテナにログインする
 $ docker-compose exec php bash
