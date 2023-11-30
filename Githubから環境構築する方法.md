@@ -129,7 +129,7 @@ root@~# exit
 ```
 
 ## 動作確認
-1. ToDoAppのログインテスト （未実装）  
+1. ToDoAppのログインテストをする
 - Seeder でユーザーアカウントを確認してログインしてください  
 ブラウザに [http://localhost/login](http://localhost/login) でアクセスしてログインする  
 2. phpMyAdmin（DB管理ツール）　の表示を確認する  
