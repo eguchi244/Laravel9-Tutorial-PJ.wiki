@@ -130,7 +130,7 @@ root@~# exit
 
 ## 動作確認
 1. ToDoAppのログインテストをする
-- UsersTableSeeder.phpからユーザーアカウントを確認してログインしてください
+- UsersTableSeeder.phpからユーザーアカウントを確認してログインしてください  
 ブラウザに [http://localhost/login](http://localhost/login) でアクセスしてログインする  
 2. phpMyAdmin（DB管理ツール）　の表示を確認する  
 ブラウザに [http://localhost:8080](http://localhost:8080) でアクセスして表示されればOKです。
