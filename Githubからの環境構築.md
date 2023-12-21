@@ -39,7 +39,7 @@ PCに下記がインストールと設定がされていること。
 
 * Linux/Unix開発環境
    * Windows ： WSL2（Ubuntu）, Curl
-   * Mac ： HomeBrew
+   * Mac ： HomeBrew（今回は使いませんが入っていることが望ましいです）
 * Docker, Docker-compose
 * composer
 * npm 
