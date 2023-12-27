@@ -1,17 +1,30 @@
-# Laravel入門 - Laravelを使ってみよう!
+# ポートフォリオ
 
 ## 概要
-Laravel9のチュートリアル（Laravel入門 - Laravelを使ってみよう!）の開発をするレポジトリーです。  
-具体的な開発内容は下記のZennの書籍をご覧ください。  
-[Laravel入門 - Laravelを使ってみよう!](https://zenn.dev/eguchi244_dev/books/laravel-tutorial-books)
+Laravelで実装したToDoアプリケーションです。  
+ZennのWEB書籍を執筆する際に制作しました。  
+アプリ名：ToDoApp   
+WEB書籍：[Laravel入門 - Laravelを使ってみよう!](https://zenn.dev/eguchi244_dev/books/laravel-tutorial-books)
 
-## 目的＆内容
-開発中の ToDoApp(ToDoListアプリ) を Docker による Laravel9 で環境構築を実施します。  
-この README は Github から環境構築するための手順を記載したものです。
+## 制作経緯
+本アプリとWEB書籍はLaravel9のチュートリアル教材として活用したいという気持ちから制作しました。 
+
+制作にあたっては下記の項目を
+
+* Dockerによる環境構築の高速化
+* CRUDを網羅するアプリケーションを制作する
+* 認証機能を実装する
+* メール機能を実装する
+* リッチUIを実現する
+* 情報の少ない「LaravelMixとLaravel/uiに戻して実装する」を実現する
+
+満たす体験を実現したいという思いがありました。
 
 ## システム構成
 【システム構成】
-* フレームワーク ： Laravel Framework 9.x.x(LaravelMix)
+* フレームワーク ： Laravel Framework 9.x.x
+* フロントエンドビルドツール：LaravelMix
+* 認証ライブラリ ： Laravel/ui
 * データベース ： MYSQL 5.7.36
 * DB管理ツール ： phpMyAdmin latest
 * PHP ： PHP 8.0.x
@@ -45,6 +58,7 @@ PCに下記がインストールと設定がされていること。
 * npm 
 
 ## 環境構築
+Github からローカル環境に構築するための手順です。  
 任意の作業フォルダ内で下記を実施してください。
 
 1. GitHubよりプロジェクトをダウンロードする
