@@ -137,7 +137,7 @@ mysql> SELECT * FROM folders;
 # tasksテーブルのデータを確認する
 mysql> SELECT * FROM tasks;
 # MySQLからログアウトする
-mysql>quit
+mysql> quit
 # DBコンテナからログアウトする
 root@~# exit
 ```
