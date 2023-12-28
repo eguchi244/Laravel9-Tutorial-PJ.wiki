@@ -2,7 +2,7 @@
 
 ## 概要
 Laravelで実装したToDoアプリケーションです。  
-ZennのWEB書籍を執筆する際に制作しました。  
+ZennのWEB書籍を執筆するために制作しました。  
 アプリ名：ToDoApp   
 WEB書籍：[Laravel入門 - Laravelを使ってみよう!](https://zenn.dev/eguchi244_dev/books/laravel-tutorial-books)
 
