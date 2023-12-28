@@ -16,9 +16,8 @@ WEB書籍：[Laravel入門 - Laravelを使ってみよう!](https://zenn.dev/egu
 * 認証機能を実装する
 * メール機能を実装する
 * リッチUIを実現する
-* 情報の少ない「LaravelMixとLaravel/uiに戻して実装する」を実現する
 
-満たす体験を実現したいという思いがありました。
+満たす体験を実現するようにしました。
 
 ## システム構成
 【システム構成】
@@ -150,6 +149,3 @@ root@~# exit
 ブラウザに [http://localhost:8080](http://localhost:8080) でアクセスして表示されればOKです。
 3. Mailhog（メールテストサーバ）の表示を確認する   
 ブラウザに [http://localhost:8025](http://localhost:8025) でアクセスして表示されればOKです。
-
-
-以上です。
